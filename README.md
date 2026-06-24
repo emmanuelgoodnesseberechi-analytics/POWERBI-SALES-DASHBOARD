@@ -1,10 +1,6 @@
 # POWERBI-SALES-DASHBOARD
 Sales analytics dashboard built in Power BI featuring KPI tracking, trend analysis and data-driven reporting.
 
-##Dashboard Preview
-
-![Dashboard Screenshot](./DASHBOARD%20SCREENSHOT.jpeg)
-
 Project Overview
 
 This project presents an interactive Power BI dashboard designed to analyze sales performance and provide actionable business insights. The dashboard enables users to explore key metrics, monitor trends and evaluate business performance through dynamic visualizations.
@@ -50,3 +46,8 @@ Author
 Emmanuel Goodness Eberechi
 
 Data Analyst | Excel | SQL | Power BI | Python
+
+Markdown
+##Dashboard Preview
+
+![Dashboard Screenshot](./DASHBOARD%20SCREENSHOT.jpeg)
